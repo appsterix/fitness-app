@@ -2,7 +2,7 @@
 
 A web app you can install on your phone. It builds a two-week training plan that mixes strength and cardio, runs your workouts with timers, and tracks your progress. There is no server and no sign-in: all data stays on the device.
 
-**Live:** published with GitHub Pages at `https://<username>.github.io/<repository>/`
+**Live:** published with GitHub Pages at `https://appsterix.github.io/fitness-app/`
 
 ## Features
 
